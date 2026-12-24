@@ -1,0 +1,36 @@
+@font-face{
+    src: url(fonts/FjallaOne-Regular.ttf);
+    font-family: "Fjalla One";
+    font-weight: 400;
+}
+
+@font-face{
+    src: url(fonts/BebasNeue-Regular.ttf);
+    font-family: bebasneue;
+}
+
+body{
+    font-family: "Fjalla One", sans-serif;
+    background-color: black;
+    color: white;
+}
+
+h3{
+    font-family: bebasneue;
+    font-size: 30px;
+    font-weight: bolder;
+    border: dotted white 2px;
+    width: fit-content;
+    box-shadow: 50px black;
+    text-shadow: 2px 2px black;
+    color: green;
+}
+
+#form2{
+    background-color: slategray;
+}
+
+#h3element{
+    color: black;
+    font-weight: bolder;
+}
