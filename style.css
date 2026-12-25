@@ -82,3 +82,30 @@ h4{
 #floatbox img{
     float: right;
 }
+
+#singlediv{
+    display: flex;
+    justify-content: center;
+    width: 200px;
+    height: 100px;
+    background-color: black;
+    border: gray solid 8px;
+    color: aqua;
+    text-shadow: 1px 1px 3px black;
+    overflow: scroll;
+    margin: 5px;
+}
+
+#div{
+    display: inline-block;
+    width: fit-content;
+    height: 100px;
+    background-color: rgb(51, 51, 252);
+}
+
+#span{
+    display: inline-block;
+    width: fit-content;
+    height: 100px;
+    background-color: rgb(109, 255, 41);
+}
