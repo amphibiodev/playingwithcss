@@ -1,0 +1,30 @@
+*{
+    box-sizing: border-box;
+}
+
+#firstdiv{
+    float: left;
+    border: 2px solid black;
+    width: 50%;
+    height: 50%;
+    background-color: tomato;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#seconddiv{
+    float: left;
+    width: 50%;
+    border: 2px solid black;
+    height: 50%;
+    background-color: rgb(65, 65, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    height: 100vh;
+    background-color: rgb(59, 59, 59);
+}
